@@ -1,5 +1,5 @@
 ## Contexte
-Système de modération automatique de messages dans une plate-forme de discussion.
+Créeer un système de modération automatique de messages dans une plate-forme de discussion.
 
 ## Spécifications
 Vous développez un système de modération de messages pour une plateforme de discussion. Lorsqu’un utilisateur envoie un message, il passe par plusieurs filtres successifs :
