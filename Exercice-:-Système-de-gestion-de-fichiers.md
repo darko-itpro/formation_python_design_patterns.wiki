@@ -8,7 +8,7 @@ Un dossier (`folder`) sera un objet qui possède les mêmes propriétés qu'un f
 
 Pour une première version, nom et taille peuvent être des paramètres du constructeur si pertinent.
 
-Ajouter une méthode `display(indent=0)` qui permet un affichage de la structure selon l'exemple suivant :
+Ajouter à ces deux types une méthode `display(indent=0)` qui permet un affichage de la structure selon l'exemple suivant :
 ```
 root/
 │
@@ -20,4 +20,8 @@ root/
         └── file4.txt (30 Ko)
 ```
 
-Si nous avons du temps, nous pouvons voir l'usage de la bibliothèque Rich et en particulier le [type Tree](https://rich.readthedocs.io/en/stable/tree.html). La signature sera alors différente.
+Assurez-vous que vous pouvez traiter cet arbre à partir d'un nœud.
+
+Pouvez-vous proposer une évolution permettant de charger une arborescence réelle ?
+
+(optionnel) Si nous avons vu la bibliothèque Rich et en particulier le [type Tree](https://rich.readthedocs.io/en/stable/tree.html), l'utiliser pour l'affichage. La signature sera alors différente.
